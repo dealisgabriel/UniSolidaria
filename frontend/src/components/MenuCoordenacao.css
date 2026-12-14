@@ -1,0 +1,36 @@
+.menu-coordenacao {
+  margin-bottom: 24px;
+}
+
+.menu-coordenacao-titulo {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.menu-coordenacao nav {
+  display: flex;
+  gap: 4px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.menu-coordenacao a {
+  padding: 10px 16px;
+  text-decoration: none;
+  color: #6b7280;
+  font-weight: bold;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+}
+
+.menu-coordenacao a:hover {
+  color: var(--cor-texto);
+}
+
+.menu-coordenacao a.active {
+  color: var(--cor-principal);
+  border-bottom-color: var(--cor-principal);
+}

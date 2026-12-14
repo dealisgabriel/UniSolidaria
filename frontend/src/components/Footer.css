@@ -1,0 +1,13 @@
+.footer {
+  text-align: center;
+  padding: 24px;
+  background-color: #1f2937;
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.footer-ods {
+  margin-top: 4px;
+  font-size: 12px;
+  opacity: 0.8;
+}

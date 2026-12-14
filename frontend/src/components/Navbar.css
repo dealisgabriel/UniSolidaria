@@ -1,0 +1,62 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: var(--cor-principal);
+}
+
+.navbar-logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.navbar-links .navbar-botao {
+  background-color: white;
+  color: var(--cor-principal);
+  padding: 8px 16px;
+  border-radius: 8px;
+  opacity: 1;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-usuario {
+  color: white;
+  font-weight: bold;
+}
+
+.navbar-sair {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.navbar-sair:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}

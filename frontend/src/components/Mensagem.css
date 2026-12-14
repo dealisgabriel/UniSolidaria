@@ -1,0 +1,20 @@
+.mensagem {
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.mensagem-erro {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.mensagem-sucesso {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.mensagem-aviso {
+  background-color: #fef3c7;
+  color: #92400e;
+}

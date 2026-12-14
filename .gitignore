@@ -1,0 +1,11 @@
+# Dependências e arquivos gerados
+node_modules/
+dist/
+target/
+
+# Senhas e configurações locais
+secrets.properties
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store

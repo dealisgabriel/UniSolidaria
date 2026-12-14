@@ -1,0 +1,34 @@
+.pagina-formulario {
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.pagina-formulario h1 {
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.pagina-formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rodape-formulario {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.rodape-formulario a {
+  color: var(--cor-principal);
+  font-weight: bold;
+}
