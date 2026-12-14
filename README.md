@@ -211,4 +211,4 @@ Entre com o e-mail **`coordenacao@projeto.com`**, criado pelo script do banco.
 
 ---
 
-Desenvolvido por **[Seu nome]** — Programa Transforma Futuros
+Desenvolvido por Gabriel Lucas Dealis Bilhéo — Programa Transforma Futuros
